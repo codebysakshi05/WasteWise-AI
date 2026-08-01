@@ -2,7 +2,9 @@
 
 ### Restaurant Food Waste & Inventory Intelligence System
 
-WasteWise AI is a SQL-powered analytics and decision-support system designed to help restaurants identify food waste, understand inventory risk, detect upcoming expiry, compare inventory with demand, and generate actionable recommendations.
+WasteWise AI is a **SQL-powered analytics and decision-support system** designed to help restaurants identify food waste, understand inventory risk, detect upcoming expiry, compare inventory with demand, and generate actionable recommendations.
+
+> **From "What do we have?" to "What should we do next?"**
 
 ---
 
@@ -17,17 +19,19 @@ Restaurants can lose significant money because of:
 - Overstocking
 - Poor demand estimation
 
-Traditional inventory tracking tells restaurants **what they have**.
+Traditional inventory systems mainly answer:
+
+> **"What inventory do we have?"**
 
 WasteWise goes further by asking:
 
-> **What should the restaurant do about it?**
+> **"Is this inventory needed, is it at risk, and what should we do about it?"**
 
 ---
 
 ## 💡 Solution
 
-WasteWise connects restaurant operations data to generate actionable insights.
+WasteWise connects restaurant operations data to generate practical business insights.
 
 ```text
 Orders
@@ -43,5 +47,7 @@ Inventory
 Expiry Risk
    ↓
 Waste Analysis
+   ↓
+Decision Engine
    ↓
 Recommended Action
