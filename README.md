@@ -59,3 +59,52 @@ Recommended Action
 WasteWise AI includes an interactive Power BI dashboard for monitoring restaurant waste, inventory expiry risk, and operational risk.
 
 ![WasteWise AI Dashboard](docs/dashboard.png)
+
+---
+
+## 📈 Key Business Insights
+
+### 💰 Waste Cost by Restaurant
+
+| Restaurant | Waste Cost |
+|---|---:|
+| Urban Tadka | ₹3,632.50 |
+| Bengaluru Spice Hub | ₹2,737.50 |
+| Green Bowl Cafe | ₹2,381.50 |
+
+Urban Tadka has the highest recorded waste cost, indicating the greatest financial impact among the three restaurants.
+
+### 🗑️ Waste Breakdown
+
+| Waste Type | Waste Cost |
+|---|---:|
+| Overproduction | ₹3,920.00 |
+| Expired | ₹3,564.00 |
+| Spoilage | ₹1,012.50 |
+| Preparation Waste | ₹255.00 |
+
+Overproduction is the largest waste contributor, followed by expired inventory.
+
+### 🚨 Inventory Risk
+
+The Power BI dashboard identifies inventory approaching expiry and calculates the associated financial exposure, helping restaurants prioritize ingredients that need immediate attention.
+
+### 🧠 WasteWise Risk Score
+
+WasteWise combines:
+
+- Waste rate
+- Expiry risk
+- Inventory exposure
+
+to generate an overall restaurant risk score and support data-driven operational decisions.
+
+---
+
+## 🛠️ Tech Stack
+
+- MySQL
+- SQL
+- Power BI
+- GitHub
+- Data Analytics
