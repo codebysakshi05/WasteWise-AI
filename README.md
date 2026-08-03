@@ -51,3 +51,11 @@ Waste Analysis
 Decision Engine
    ↓
 Recommended Action
+
+---
+
+## 📊 Power BI Dashboard
+
+WasteWise AI includes an interactive Power BI dashboard for monitoring restaurant waste, inventory expiry risk, and operational risk.
+
+![WasteWise AI Dashboard](docs/dashboard.png)
